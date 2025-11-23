@@ -1,16 +1,41 @@
 ## Hi there 👋
 
-<!--
-**Roshini25git/Roshini25git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Roshini!
 
-Here are some ideas to get you started:
+### 🌱 Aspiring Data Analyst  
+I love working with data, visualizations, and insights that help businesses grow.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Tools & Technologies  
+- *Data Analysis:* Python, Pandas, NumPy  
+- *Visualization:* Power BI, Excel, Matplotlib  
+- *Databases:* SQL  
+- *Other:* Git & GitHub, Jupyter Notebook  
+
+---
+
+## 📊 Featured Projects  
+Here are some of my best works:
+
+- *E-commerce report Analysis*  
+  Excel & Power BI dashboard to understand revenue, orders, and customer trends.
+
+- *customer feedback performance Analysis*  
+  Analyzed data to explore market growth, charging patterns, and customer behavior.
+
+- *intelligence surveillance for crisis situation *  
+  AI powered face detection for for real time monitoring .
+
+> 👉 More projects available in my repositories!
+
+---
+
+## 📈 GitHub Stats  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Roshini25git&show_icons=true)
+
+---
+
+## 📫 Connect With Me  
+- *Email:sroshini2004@gmail.com  
+- *LinkedIn:www.linkedin.com/in/roshinis25
